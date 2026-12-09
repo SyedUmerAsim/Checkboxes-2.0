@@ -4,16 +4,42 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Checkboxes</title>
+    <link rel="stylesheet" href="index.css">
 </head>
+
 <body>
     <h1>Checkboxes Update in progress!</h1>
     <div class="Intro_screen">
         <pre>
-            Welcome to Checkboxes, a 2D pixel art game/website! 
-            Let your imagination come to life by making whatever you can think of in a grid of
-            10x10, 50x50, 100x100, or even 500x500 grids! (custom grids availible too!)
+
+
+
+
+                         Welcome to Checkboxes, a 2D pixel art game/website! 
+               Let your imagination come to life by making whatever you can think of in 
+                        a grid of 10x10, 50x50, 100x100, or even 500x500 grids! 
+                                  (custom grids availible too!)
+
+
+
+
+
+                                <button id="Start" onclick="Start()">Let's Go!</button>
         </pre>
-        <button id="Start">Let's Go!</button>
     </div>
+
+    <div class="Main_screen">
+        <pre id="Selection_gridsize">               
+            Select your grid size:
+        </pre>
+        <div id="button_container">
+            <button>10x10</button>
+            <button>50x50</button>
+            <button>100x100</button>
+            <button>500x500</button>
+        </div>
+    </div>
+<script src="index.js"></script>
 </body>
+
 </html>

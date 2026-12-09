@@ -1,0 +1,33 @@
+.Intro_screen {
+    font-size: 21px;
+    transform: translate(160px, 0px);
+}
+
+#Start {
+    font-size: 17px;
+    transform: translate(160px, 0px);
+}
+
+.Main_screen {
+    display: none;
+    font-size: 21px;
+    transform: translate(460px, 0px);
+}
+
+button {
+    font-size: 17px;
+    width: 100px;
+    height: 50px;
+    border-radius: 10px;
+    background-color: #f0f0f0;
+    border: 1px solid #545353;
+    cursor: pointer;
+}
+
+#button_container {
+    display: inline-flex;
+    flex-direction: row;
+    justify-content: center;
+    column-gap: 30px;
+    transform: translate(40px, 0px);
+}
