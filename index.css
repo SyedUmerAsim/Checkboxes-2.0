@@ -1,17 +1,17 @@
 .Intro_screen {
     font-size: 21px;
-    transform: translate(160px, 0px);
+    transform: translate(60px, 0px);
 }
 
 #Start {
     font-size: 17px;
-    transform: translate(160px, 0px);
+    transform: translate(60px, 0px);
 }
 
 .Main_screen {
     display: none;
     font-size: 21px;
-    transform: translate(460px, 0px);
+    transform: translate(370px, 0px);
 }
 
 button {
@@ -31,3 +31,22 @@ button {
     column-gap: 30px;
     transform: translate(40px, 0px);
 }
+
+
+#fifty_grid {
+    position: absolute;
+    display: none;
+    transform: translate(430px, 0px);
+}
+
+#hundred_grid {
+    position: absolute;
+    display: none;
+    transform: translate(430px, 0px);
+}
+
+#fivehundred_grid {
+    position: absolute;
+    display: none;
+    transform: translate(430px, 0px);
+}   

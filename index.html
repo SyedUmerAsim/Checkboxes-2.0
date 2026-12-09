@@ -24,7 +24,7 @@
 
 
 
-                                <button id="Start" onclick="Start()">Let's Go!</button>
+                                         <button id="Start" onclick="Start()">Let's Go!</button>
         </pre>
     </div>
 
@@ -33,13 +33,36 @@
             Select your grid size:
         </pre>
         <div id="button_container">
-            <button>10x10</button>
-            <button>50x50</button>
-            <button>100x100</button>
-            <button>500x500</button>
+            <button onclick="fifty()">50x50</button>
+            <button onclick="hundred()">100x100</button>
+            <button onclick="fivehundred()">500x500</button>
+            <button onclick="custom_grid()">custom</button>
         </div>
     </div>
+    <div id="fifty_grid">
+        <img src="images/Bold 50_50 Grid Board.png" alt="50x50 grid image" height="450">
+    </div>
+    <div id="hundred_grid">
+        <img src="images/Bold 100_100 Graph Grid Panel.png" alt="100x100 grid image" height="450">
+    </div>
+    <div id="fivehundred_grid">
+        <img src="images/Minimal Graph Paper Grid.png" alt="500x500 grid image" height="450">
+    </div>
+    
 <script src="index.js"></script>
 </body>
 
 </html>
+
+
+
+
+<!-- <div class="Grid_selection_slider">
+        <div class="Grids">
+            <img src="images/Bold 50×50 Grid Board.png" alt="50x50 grid image"> 
+            <img src="images/Bold 100×100 Graph Grid Panel.png" alt="100x100 grid image"> 
+            <img src="images/Minimal Graph Paper Grid.png" alt="500x500 grid image"> 
+        </div>
+        <button class="Prev" onclick="Prev_grid()">&#10094</button>
+        <button class="Next" onclick="Next_grid()">&#10095</button>
+    </div>-->
