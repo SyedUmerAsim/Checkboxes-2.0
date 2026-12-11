@@ -2,6 +2,10 @@
     font-size: 21px;
     transform: translate(60px, 0px);
 }
+#WIS {
+    font-size:13px;
+    transform: translate(0px, 200px);
+}
 
 #Start {
     font-size: 17px;
@@ -31,12 +35,25 @@ button {
     column-gap: 30px;
     transform: translate(40px, 0px);
 }
-#Select_gridbn {
+#Select50_gridbn {
     display: none;
     height: 90px;
     width: 170px;
     transform: translate(550px, 350px)
 }
+#Select100_gridbn {
+    display: none;
+    height: 90px;
+    width: 170px;
+    transform: translate(550px, 350px)
+}
+#Select500_gridbn {
+    display: none;
+    height: 90px;
+    width: 170px;
+    transform: translate(550px, 350px)
+}
+
 
 #Fifty_grid {
     position: absolute;
