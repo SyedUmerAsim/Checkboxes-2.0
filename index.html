@@ -7,8 +7,7 @@
     <link rel="stylesheet" href="index.css">
 </head>
 
-<body>
-    <h1>Checkboxes Update in progress!</h1>
+<body>  
     <div class="Intro_screen">
         <pre>
 
@@ -33,22 +32,23 @@
             Select your grid size:
         </pre>
         <div id="button_container">
-            <button onclick="fifty()">50x50</button>
-            <button onclick="hundred()">100x100</button>
-            <button onclick="fivehundred()">500x500</button>
-            <button onclick="custom_grid()">custom</button>
+            <button onclick="Fifty_gridbn()">50x50</button>
+            <button onclick="Hundred_gridbn()">100x100</button>
+            <button onclick="Fivehundred_gridbn()">500x500</button>
+            <button onclick="Custom_gridbn()">custom</button>
         </div>
+        <button id="Select_gridbn" onclick="Select_gridbn()">Select</button>
     </div>
-    <div id="fifty_grid">
+    <div id="Fifty_grid">
         <img src="images/Bold 50_50 Grid Board.png" alt="50x50 grid image" height="450">
     </div>
-    <div id="hundred_grid">
+    <div id="Hundred_grid">
         <img src="images/Bold 100_100 Graph Grid Panel.png" alt="100x100 grid image" height="450">
     </div>
-    <div id="fivehundred_grid">
+    <div id="Fivehundred_grid">
         <img src="images/Minimal Graph Paper Grid.png" alt="500x500 grid image" height="450">
     </div>
-    
+
 <script src="index.js"></script>
 </body>
 

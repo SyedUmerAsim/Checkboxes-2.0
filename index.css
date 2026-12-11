@@ -31,22 +31,27 @@ button {
     column-gap: 30px;
     transform: translate(40px, 0px);
 }
-
-
-#fifty_grid {
-    position: absolute;
+#Select_gridbn {
     display: none;
-    transform: translate(430px, 0px);
+    height: 90px;
+    width: 170px;
+    transform: translate(550px, 350px)
 }
 
-#hundred_grid {
+#Fifty_grid {
     position: absolute;
     display: none;
-    transform: translate(430px, 0px);
+    transform: translate(430px, -50px)
 }
 
-#fivehundred_grid {
+#Hundred_grid {
     position: absolute;
     display: none;
-    transform: translate(430px, 0px);
+    transform: translate(430px, -50px);
+}
+
+#Fivehundred_grid {
+    position: absolute;
+    display: none;
+    transform: translate(430px, -50px);
 }   

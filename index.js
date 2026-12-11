@@ -3,20 +3,23 @@ function Start() {
     document.getElementsByClassName("Main_screen")[0].style.display = "block"
 }
 
-function fifty() {
-    document.getElementById("fifty_grid").style.display = "block"
-    document.getElementById("hundred_grid").style.display = "none"
-    document.getElementById("fivehundred_grid").style.display = "none"
+function Fifty_gridbn() {
+    document.getElementById("Fifty_grid").style.display = "block"
+    document.getElementById("Hundred_grid").style.display = "none"
+    document.getElementById("Fivehundred_grid").style.display = "none"
+    document.getElementById("Select_gridbn").style.display = "block"
 }
 
-function hundred() {
-    document.getElementById("hundred_grid").style.display = "block"
-    document.getElementById("fifty_grid").style.display = "none"
-    document.getElementById("fivehundred_grid").style.display = "none"
+function Hundred_gridbn() {
+    document.getElementById("Hundred_grid").style.display = "block"
+    document.getElementById("Fifty_grid").style.display = "none"
+    document.getElementById("Fivehundred_grid").style.display = "none"
+    document.getElementById("Select_gridbn").style.display = "block"
 }
 
-function fivehundred() {
-    document.getElementById("fivehundred_grid").style.display = "block"
-    document.getElementById("fifty_grid").style.display = "none"
-    document.getElementById("hundred_grid").style.display = "none"
+function Fivehundred_gridbn() {
+    document.getElementById("Fivehundred_grid").style.display = "block"
+    document.getElementById("Fifty_grid").style.display = "none"
+    document.getElementById("Hundred_grid").style.display = "none"
+    document.getElementById("Select_gridbn").style.display = "block"
 }
